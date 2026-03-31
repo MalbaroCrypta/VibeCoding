@@ -1,0 +1,11 @@
+node_modules
+.next
+frontend/.next
+frontend/node_modules
+backend/.venv
+__pycache__
+*.pyc
+.env
+.env.*
+coverage
+.DS_Store
